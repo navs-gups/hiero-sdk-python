@@ -1,3 +1,11 @@
+# Example: Interpreting transaction response codes using the Hiero Python SDK
+#
+# This script demonstrates how to work with ResponseCode values returned from
+# a transaction receipt and how to interpret whether a transaction succeeded,
+# failed, or returned an unknown status.
+#
+# It uses a mock TransactionReceipt object for demonstration purposes.
+
 from hiero_sdk_python import ResponseCode
 
 

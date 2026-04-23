@@ -1,3 +1,10 @@
+# Note:
+# This example assumes that valid testnet credentials are available in the .env file.
+# If the query fails, verify that:
+# - OPERATOR_ID and OPERATOR_KEY are correctly set
+# - The account has sufficient balance
+# - The network is set to "testnet"
+
 r"""
 
 TLS Query Balance Example.

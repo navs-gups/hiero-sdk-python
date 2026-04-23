@@ -30,6 +30,17 @@ Create a `.env` file in your project root with your Hedera testnet credentials.
 
 A sample file is provided: [.env.example](https://github.com/hiero-ledger/hiero-sdk-python/blob/main/.env.example)
 
+### Verify Your Setup
+
+After completing the setup and configuring your environment variables, you can verify that everything is working correctly by running one of the example scripts.
+
+For example:
+
+```bash
+python examples/<example_file>.py
+
+Make sure your .env file contains valid Hedera testnet credentials (e.g., account ID and private key) before running the script.
+
 
 ### Basic Usage
 
